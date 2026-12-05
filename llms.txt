@@ -1,0 +1,34 @@
+# llms.txt — Offline World Builder
+
+Machine-readable entry point for offline coding agents.
+
+## Project identity
+- Name: offline-world-builder
+- Purpose: Deterministic, physics-aware, offline procedural generator of solvable 2D platformer levels
+- Philosophy: Local-first classical reasoning (5-Senses inspired) + modular engine-friendly output (game-engine-docs inspired)
+- Runtime: Python 3.10+, pure offline
+
+## Required reading order
+1. README.md
+2. AGENTS.md
+3. docs/ARCHITECTURE.md
+4. docs/PHYSICS.md
+5. docs/GENERATION_PIPELINE.md
+6. docs/EXPORT_FORMAT.md
+
+## Core modules
+- src/physics/          Jump arcs, reachability graphs, solvability verification
+- src/generator/        Rhythm + geometry + obstacle placement pipeline
+- src/export/           JSON and engine-ready serializers
+- src/cli/              Command-line entry points
+
+## Hard constraints (must never be violated)
+- Offline only
+- Seeded determinism
+- Every level must pass solvability check
+- No network, no telemetry, no mandatory external models
+
+## Quick verification
+pytest tests/ -q
+python -m src.cli generate --seed 42 --out /tmp/l.json
+python -m src.cli validate /tmp/l.json

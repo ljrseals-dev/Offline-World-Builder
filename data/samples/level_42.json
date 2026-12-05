@@ -1,0 +1,88 @@
+{
+  "version": "0.1",
+  "seed": 42,
+  "width": 60,
+  "height": 16,
+  "start": [
+    3,
+    12
+  ],
+  "goal": [
+    50,
+    8
+  ],
+  "platforms": [
+    [
+      2,
+      12,
+      5,
+      1
+    ],
+    [
+      10,
+      10,
+      5,
+      1
+    ],
+    [
+      17,
+      8,
+      3,
+      1
+    ],
+    [
+      25,
+      9,
+      3,
+      1
+    ],
+    [
+      33,
+      7,
+      3,
+      1
+    ],
+    [
+      40,
+      7,
+      3,
+      1
+    ],
+    [
+      48,
+      8,
+      8,
+      1
+    ],
+    [
+      39,
+      10,
+      3,
+      1
+    ],
+    [
+      22,
+      6,
+      3,
+      1
+    ],
+    [
+      29,
+      5,
+      4,
+      1
+    ]
+  ],
+  "hazards": [],
+  "enemies": [
+    [
+      51,
+      7
+    ]
+  ],
+  "meta": {
+    "difficulty": 0.5,
+    "generator": "offline-world-builder",
+    "philosophy": "classical physics + critical-path first"
+  }
+}
